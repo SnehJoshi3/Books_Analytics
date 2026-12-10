@@ -1,0 +1,501 @@
+Book_ID,Title,Author,Genre,Published_Year,Price,Stock,Inventory_Value,Stock_Tier,Price_Tier,Book_Age,Publishing_Era,Price_vs_Genre_Avg,Broad_Category,Title_Word_Count,Has_Number_in_Title,Author_Book_Count
+1,Configurable modular throughput,Joseph Crane,Biography,1949,21.34,100,2134.0,Overstock,Mid,77,Classic,-6.326923076923077,Non-Fiction,3,False,1
+2,Persevering reciprocal knowledge user,Mario Moore,Fantasy,1971,35.8,19,680.1999999999999,Healthy,Premium,55,Mid-Century,9.818309859154926,Fiction,4,False,1
+3,Streamlined coherent initiative,Derrick Howard,Non-Fiction,1913,15.75,27,425.25,Healthy,Budget,113,Classic,-13.017462686567164,Non-Fiction,3,False,1
+4,Customizable 24hour product,Christopher Andrews,Fiction,2020,43.52,8,348.16,Low,Premium,6,Recent,15.138666666666673,Fiction,3,True,1
+5,Adaptive 5thgeneration encoding,Juan Miller,Fantasy,1956,10.95,16,175.2,Healthy,Budget,70,Mid-Century,-15.031690140845072,Fiction,3,True,1
+6,Advanced encompassing implementation,Bryan Morgan,Biography,1985,6.56,2,13.12,Low,Budget,41,Mid-Century,-21.106923076923078,Non-Fiction,3,False,1
+7,Open-architected exuding structure,Jacqueline Young,Romance,1927,43.63,95,4144.85,Overstock,Premium,99,Classic,15.846486486486487,Fiction,3,False,1
+8,Persistent local encoding,Troy Cox,Science Fiction,2019,48.99,84,4115.16,Overstock,Premium,7,Recent,22.013690476190476,Fiction,3,False,1
+9,Optimized interactive challenge,Colin Buckley,Fantasy,1987,14.33,70,1003.1,Healthy,Budget,39,Mid-Century,-11.651690140845071,Fiction,3,False,1
+10,Ergonomic national hub,Samantha Ruiz,Mystery,2015,24.63,25,615.75,Healthy,Mid,11,Recent,-1.8051898734177243,Fiction,3,False,1
+11,Secured zero tolerance time-frame,Denise Barnes,Fantasy,1998,35.95,10,359.5,Low,Premium,28,Modern,9.968309859154932,Fiction,4,False,1
+12,Polarized optimal array,Destiny Scott,Non-Fiction,1989,27.43,63,1728.09,Healthy,Mid,37,Mid-Century,-1.3374626865671644,Non-Fiction,3,False,1
+13,Adaptive 5thgeneration orchestration,Jaclyn Miller,Romance,1913,14.04,99,1389.9599999999998,Overstock,Budget,113,Classic,-13.743513513513516,Fiction,3,True,1
+14,Re-engineered demand-driven parallelism,Jeremy Hayes,Science Fiction,1933,6.04,95,573.8,Overstock,Budget,93,Classic,-20.936309523809527,Fiction,3,False,1
+15,User-friendly motivating strategy,Keith Smith,Non-Fiction,1997,23.83,58,1382.1399999999999,Healthy,Mid,29,Modern,-4.937462686567166,Non-Fiction,3,False,1
+16,Vision-oriented tangible project,Christopher Price,Mystery,1941,10.07,8,80.56,Low,Budget,85,Classic,-16.365189873417723,Fiction,3,False,1
+17,Reduced secondary core,Benjamin Peters,Fantasy,1966,5.37,45,241.65,Healthy,Budget,60,Mid-Century,-20.61169014084507,Fiction,3,False,1
+18,Adaptive 4thgeneration concept,Hector Palmer,Non-Fiction,2021,39.47,32,1263.04,Healthy,Premium,5,Recent,10.702537313432835,Non-Fiction,3,True,1
+19,Progressive asymmetric Internet solution,Sean Miller,Science Fiction,1990,11.31,1,11.31,Low,Budget,36,Modern,-15.666309523809526,Fiction,4,False,1
+20,Face-to-face systematic throughput,Teresa Brennan,Non-Fiction,1978,48.13,64,3080.32,Healthy,Premium,48,Mid-Century,19.36253731343284,Non-Fiction,3,False,1
+21,Down-sized static interface,Todd Brown,Biography,1925,47.13,87,4100.31,Overstock,Premium,101,Classic,19.463076923076926,Non-Fiction,3,False,1
+22,Multi-layered optimizing migration,Wesley Escobar,Fiction,1908,39.23,78,3059.9399999999996,Overstock,Premium,118,Classic,10.848666666666666,Fiction,3,False,1
+23,Reverse-engineered context-sensitive hardware,Christina Hernandez,Mystery,1967,38.55,70,2698.5,Healthy,Premium,59,Mid-Century,12.114810126582274,Fiction,3,False,1
+24,Ergonomic incremental hub,Tanya Mcdonald,Biography,1907,32.74,54,1767.96,Healthy,Mid,119,Classic,5.0730769230769255,Non-Fiction,3,False,1
+25,Devolved mobile conglomeration,Alexander Bailey,Biography,1984,8.55,79,675.45,Overstock,Budget,42,Mid-Century,-19.116923076923076,Non-Fiction,3,False,1
+26,Multi-channeled multi-tasking capability,Patricia Buck,Science Fiction,1964,21.05,41,863.0500000000001,Healthy,Mid,62,Mid-Century,-5.926309523809525,Fiction,3,False,1
+27,Team-oriented human-resource access,Cody Shah,Fantasy,1927,42.14,76,3202.64,Overstock,Premium,99,Classic,16.15830985915493,Fiction,3,False,1
+28,Expanded analyzing portal,Lisa Coffey,Fiction,1941,37.51,79,2963.29,Overstock,Premium,85,Classic,9.128666666666668,Fiction,3,False,1
+29,Quality-focused multi-tasking challenge,Katrina Underwood,Fiction,1905,31.12,100,3112.0,Overstock,Mid,121,Classic,2.7386666666666706,Fiction,3,False,1
+30,Multi-layered global open system,Jose Meyer,Biography,2012,30.58,37,1131.46,Healthy,Mid,14,Modern,2.913076923076922,Non-Fiction,4,False,1
+31,Implemented encompassing conglomeration,Melissa Taylor,Fiction,2010,21.23,44,934.12,Healthy,Mid,16,Modern,-7.15133333333333,Fiction,3,False,1
+32,Synergistic dedicated concept,Lisa Bailey,Mystery,2021,21.56,100,2156.0,Overstock,Mid,5,Recent,-4.875189873417725,Fiction,3,False,1
+33,Team-oriented empowering synergy,Sandra Williams,Non-Fiction,2023,35.06,49,1717.94,Healthy,Premium,3,Recent,6.292537313432838,Non-Fiction,3,False,1
+34,Stand-alone multimedia throughput,Jason Jefferson,Fantasy,1939,16.49,43,709.0699999999999,Healthy,Budget,87,Classic,-9.491690140845073,Fiction,3,False,1
+35,Grass-roots solution-oriented adapter,William Turner,Non-Fiction,2018,31.81,85,2703.85,Overstock,Mid,8,Recent,3.0425373134328346,Non-Fiction,3,False,1
+36,Open-source needs-based secured line,Jacob French,Mystery,1949,34.51,86,2967.8599999999997,Overstock,Mid,77,Classic,8.074810126582275,Fiction,4,False,1
+37,Up-sized tertiary archive,Todd Kennedy,Fantasy,1955,13.08,3,39.24,Low,Budget,71,Mid-Century,-12.901690140845071,Fiction,3,False,1
+38,Pre-emptive asynchronous leverage,Courtney Nichols,Fantasy,2022,16.47,72,1185.84,Healthy,Budget,4,Recent,-9.511690140845072,Fiction,3,False,1
+39,Optimized national process improvement,Megan Goodwin,Fiction,1978,10.99,42,461.58,Healthy,Budget,48,Mid-Century,-17.39133333333333,Fiction,4,False,1
+40,Adaptive didactic interface,Natalie Gonzalez,Fiction,1923,25.97,94,2441.18,Overstock,Mid,103,Classic,-2.4113333333333316,Fiction,3,False,1
+41,Integrated grid-enabled superstructure,Katherine Robbins,Science Fiction,1950,43.09,78,3361.0200000000004,Overstock,Premium,76,Mid-Century,16.113690476190477,Fiction,3,False,1
+42,Pre-emptive interactive focus group,Shannon Reese,Mystery,1937,48.35,82,3964.7000000000003,Overstock,Premium,89,Classic,21.914810126582278,Fiction,4,False,1
+43,Function-based zero-defect initiative,Daniel Nunez,Romance,1952,47.39,61,2890.79,Healthy,Premium,74,Mid-Century,19.606486486486485,Fiction,3,False,1
+44,Networked systemic implementation,Ryan Frank,Science Fiction,1965,13.55,0,0.0,Out of Stock,Budget,61,Mid-Century,-13.426309523809525,Fiction,3,False,1
+45,Centralized cohesive website,Luis Rogers,Mystery,1984,25.49,59,1503.9099999999999,Healthy,Mid,42,Mid-Century,-0.9451898734177249,Fiction,3,False,1
+46,Distributed attitude-oriented open system,Jamie Lambert,Romance,1923,33.17,75,2487.75,Healthy,Mid,103,Classic,5.386486486486486,Fiction,4,False,1
+47,Reverse-engineered directional conglomeration,John Christian,Fiction,2006,20.37,90,1833.3000000000002,Overstock,Mid,20,Modern,-8.01133333333333,Fiction,3,False,1
+48,Multi-channeled 5thgeneration Internet solution,Jennifer Powell,Biography,1963,24.7,94,2321.7999999999997,Overstock,Mid,63,Mid-Century,-2.966923076923077,Non-Fiction,4,True,1
+49,Robust attitude-oriented attitude,Zachary Hayes,Biography,1955,49.5,15,742.5,Low,Premium,71,Mid-Century,21.833076923076923,Non-Fiction,3,False,1
+50,Face-to-face responsive secured line,Lindsey Rodriguez,Fantasy,1970,37.0,63,2331.0,Healthy,Premium,56,Mid-Century,11.018309859154929,Fiction,4,False,1
+51,Visionary optimizing project,Douglas Bush,Biography,2022,46.3,95,4398.5,Overstock,Premium,4,Recent,18.63307692307692,Non-Fiction,3,False,1
+52,Triple-buffered neutral adapter,Kristi Phillips,Science Fiction,2003,16.53,85,1405.0500000000002,Overstock,Budget,23,Modern,-10.446309523809525,Fiction,3,False,1
+53,Triple-buffered multi-tasking help-desk,Brian Johnson,Biography,1969,29.28,60,1756.8000000000002,Healthy,Mid,57,Mid-Century,1.6130769230769246,Non-Fiction,3,False,1
+54,Progressive bi-directional methodology,Adrian Taylor,Fantasy,2015,44.78,27,1209.06,Healthy,Premium,11,Recent,18.79830985915493,Fiction,3,False,1
+55,Streamlined well-modulated migration,Isabel Wood,Romance,1934,27.32,66,1803.1200000000001,Healthy,Mid,92,Classic,-0.4635135135135151,Fiction,3,False,1
+56,Integrated intermediate Internet solution,Stacy Cabrera,Mystery,1976,7.87,67,527.29,Healthy,Budget,50,Mid-Century,-18.565189873417722,Fiction,4,False,1
+57,Team-oriented 3rdgeneration encryption,Sabrina Hernandez DVM,Romance,1962,23.59,27,636.93,Healthy,Mid,64,Mid-Century,-4.1935135135135155,Fiction,3,True,1
+58,Profound logistical capacity,Ray Walsh,Romance,1995,34.54,14,483.56,Low,Mid,31,Modern,6.756486486486484,Fiction,3,False,1
+59,Distributed directional adapter,Sarah Smith,Mystery,2012,26.0,41,1066.0,Healthy,Mid,14,Modern,-0.4351898734177233,Fiction,3,False,1
+60,Robust eco-centric capacity,Brian Haney,Biography,1990,35.14,0,0.0,Out of Stock,Premium,36,Modern,7.473076923076924,Non-Fiction,3,False,1
+61,Future-proofed upward-trending process improvement,Gregory Wallace,Non-Fiction,1934,41.05,10,410.5,Low,Premium,92,Classic,12.282537313432833,Non-Fiction,4,False,1
+62,Re-contextualized real-time strategy,Nicole Lynch,Fiction,1953,26.34,23,605.82,Healthy,Mid,73,Mid-Century,-2.0413333333333306,Fiction,3,False,1
+63,Polarized heuristic database,Franklin Mack,Fiction,1989,22.38,56,1253.28,Healthy,Mid,37,Mid-Century,-6.001333333333331,Fiction,3,False,1
+64,Polarized hybrid emulation,Christopher Washington,Science Fiction,1963,24.1,86,2072.6,Overstock,Mid,63,Mid-Century,-2.8763095238095246,Fiction,3,False,1
+65,Total explicit open architecture,Zachary Williams,Science Fiction,1982,22.7,7,158.9,Low,Mid,44,Mid-Century,-4.276309523809527,Fiction,4,False,1
+66,Synergized bandwidth-monitored workforce,Amy Marks,Fantasy,1961,28.29,93,2630.97,Overstock,Mid,65,Mid-Century,2.308309859154928,Fiction,3,False,1
+67,Grass-roots zero tolerance archive,Michelle Taylor,Biography,1966,10.23,25,255.75,Healthy,Budget,60,Mid-Century,-17.436923076923076,Non-Fiction,4,False,1
+68,Centralized responsive firmware,Alexander Nelson,Biography,1919,29.55,23,679.65,Healthy,Mid,107,Classic,1.8830769230769242,Non-Fiction,3,False,1
+69,Cloned impactful solution,Nichole Smith,Fantasy,1961,8.79,50,439.49999999999994,Healthy,Budget,65,Mid-Century,-17.191690140845072,Fiction,3,False,1
+70,Customer-focused context-sensitive process improvement,Mary Warren,Science Fiction,2021,23.45,19,445.55,Healthy,Mid,5,Recent,-3.526309523809527,Fiction,4,False,1
+71,Organized methodical productivity,Daniel Santos,Biography,1950,38.5,40,1540.0,Healthy,Premium,76,Mid-Century,10.833076923076923,Non-Fiction,3,False,1
+72,Networked contextually-based throughput,Andrea Eaton,Fantasy,1959,46.54,65,3025.1,Healthy,Premium,67,Mid-Century,20.558309859154928,Fiction,3,False,1
+73,Realigned multi-tasking installation,Patrick Contreras,Mystery,1933,21.23,39,827.97,Healthy,Mid,93,Classic,-5.205189873417723,Fiction,3,False,1
+74,Automated scalable installation,Mitchell Hess,Biography,1986,45.12,83,3744.9599999999996,Overstock,Premium,40,Mid-Century,17.45307692307692,Non-Fiction,3,False,1
+75,Multi-layered fresh-thinking solution,James Buckley,Science Fiction,1912,47.11,3,141.32999999999998,Low,Premium,114,Classic,20.133690476190473,Fiction,3,False,1
+76,Innovative directional matrix,David Castaneda,Romance,2009,41.33,9,371.96999999999997,Low,Premium,17,Modern,13.546486486486483,Fiction,3,False,1
+77,Cross-platform asynchronous encryption,Michelle Edwards,Fantasy,1935,44.28,88,3896.6400000000003,Overstock,Premium,91,Classic,18.29830985915493,Fiction,3,False,1
+78,Synergized mobile architecture,Gregory Perez,Romance,1988,13.07,86,1124.02,Overstock,Budget,38,Mid-Century,-14.713513513513515,Fiction,3,False,1
+79,Extended actuating encryption,Kylie Brown,Romance,1935,32.48,4,129.92,Low,Mid,91,Classic,4.6964864864864815,Fiction,3,False,1
+80,Compatible 24/7 forecast,Michael Anderson,Science Fiction,1985,34.84,19,661.96,Healthy,Mid,41,Mid-Century,7.863690476190477,Fiction,3,True,1
+81,Team-oriented logistical analyzer,Scott Gentry,Science Fiction,2010,44.19,13,574.47,Low,Premium,16,Modern,17.21369047619047,Fiction,3,False,1
+82,Optimized multi-state capacity,Sean Griffin,Non-Fiction,2001,45.7,38,1736.6000000000001,Healthy,Premium,25,Modern,16.93253731343284,Non-Fiction,3,False,1
+83,Sharable regional product,Michael Walker,Biography,2022,8.94,92,822.4799999999999,Overstock,Budget,4,Recent,-18.72692307692308,Non-Fiction,3,False,1
+84,Stand-alone 24hour interface,James Ortiz,Romance,1980,44.59,20,891.8000000000001,Healthy,Premium,46,Mid-Century,16.806486486486488,Fiction,3,True,1
+85,Enhanced impactful system engine,Bianca Matthews,Science Fiction,1939,19.43,29,563.47,Healthy,Budget,87,Classic,-7.546309523809526,Fiction,4,False,1
+86,Re-engineered 24/7 projection,Kathryn Williams,Non-Fiction,1948,25.51,44,1122.44,Healthy,Mid,78,Classic,-3.2574626865671625,Non-Fiction,3,True,1
+87,Decentralized actuating analyzer,Robert Johnson,Fantasy,1986,34.84,98,3414.32,Overstock,Mid,40,Mid-Century,8.858309859154932,Fiction,3,False,1
+88,Robust tangible hardware,Paul Miles,Non-Fiction,1999,40.22,32,1287.04,Healthy,Premium,27,Modern,11.452537313432835,Non-Fiction,3,False,1
+89,Mandatory exuding monitoring,Vincent Miles,Romance,1959,14.72,16,235.52,Healthy,Budget,67,Mid-Century,-13.063513513513515,Fiction,3,False,1
+90,Business-focused eco-centric help-desk,Sarah Miller,Science Fiction,1965,16.56,10,165.6,Low,Budget,61,Mid-Century,-10.416309523809527,Fiction,3,False,1
+91,Integrated exuding application,Elizabeth Morrison,Romance,1923,27.82,81,2253.42,Overstock,Mid,103,Classic,0.03648648648648489,Fiction,3,False,1
+92,Switchable context-sensitive productivity,Ashley Rodriguez,Fantasy,1911,34.21,58,1984.18,Healthy,Mid,115,Classic,8.22830985915493,Fiction,3,False,1
+93,Object-based multimedia algorithm,Frank Aguilar,Non-Fiction,2009,17.43,37,644.91,Healthy,Budget,17,Modern,-11.337462686567164,Non-Fiction,3,False,1
+94,Open-source 5thgeneration alliance,Laurie Allen,Science Fiction,2001,16.86,75,1264.5,Healthy,Budget,25,Modern,-10.116309523809527,Fiction,3,True,1
+95,Function-based heuristic analyzer,Craig Smith,Biography,1990,49.53,11,544.83,Low,Premium,36,Modern,21.863076923076925,Non-Fiction,3,False,1
+96,Up-sized impactful artificial intelligence,Rebecca Delgado,Science Fiction,1913,12.55,73,916.1500000000001,Healthy,Budget,113,Classic,-14.426309523809525,Fiction,4,False,1
+97,Open-architected stable solution,Chad Nichols,Science Fiction,2017,45.74,70,3201.8,Healthy,Premium,9,Recent,18.763690476190476,Fiction,3,False,1
+98,Digitized encompassing definition,Thomas Gonzales,Fantasy,1996,46.71,83,3876.9300000000003,Overstock,Premium,30,Modern,20.72830985915493,Fiction,3,False,1
+99,Optimized heuristic challenge,Tracy Hendrix,Science Fiction,1962,46.93,26,1220.18,Healthy,Premium,64,Mid-Century,19.953690476190474,Fiction,3,False,1
+100,Synchronized client-server service-desk,James Alvarado,Fiction,1906,49.89,29,1446.81,Healthy,Premium,120,Classic,21.50866666666667,Fiction,3,False,1
+101,Multi-tiered context-sensitive hub,Amanda Knight,Mystery,1923,48.49,40,1939.6000000000001,Healthy,Premium,103,Classic,22.05481012658228,Fiction,3,False,1
+102,Ergonomic stable open architecture,Robin Brown,Romance,1955,40.22,31,1246.82,Healthy,Premium,71,Mid-Century,12.436486486486483,Fiction,4,False,1
+103,Upgradable foreground open system,Kathryn Lopez,Science Fiction,1907,43.25,11,475.75,Low,Premium,119,Classic,16.273690476190474,Fiction,4,False,1
+104,Automated radical solution,Leonard Vega,Biography,1948,10.56,82,865.9200000000001,Overstock,Budget,78,Classic,-17.106923076923074,Non-Fiction,3,False,1
+105,Expanded explicit neural-net,Melissa Tucker,Romance,2005,30.02,4,120.08,Low,Mid,21,Modern,2.236486486486484,Fiction,3,False,1
+106,Cross-group zero administration utilization,Mary Barnett,Mystery,1988,29.58,80,2366.3999999999996,Overstock,Mid,38,Mid-Century,3.144810126582275,Fiction,4,False,1
+107,Front-line client-driven projection,Amy Andrews,Science Fiction,1996,19.85,44,873.4000000000001,Healthy,Budget,30,Modern,-7.126309523809525,Fiction,3,False,1
+108,Future-proofed fault-tolerant encoding,Larry Andrews,Science Fiction,1918,25.38,28,710.64,Healthy,Mid,108,Classic,-1.596309523809527,Fiction,3,False,1
+109,Operative foreground project,Valerie Mcfarland,Fantasy,1970,8.54,60,512.4,Healthy,Budget,56,Mid-Century,-17.441690140845072,Fiction,3,False,1
+110,Re-contextualized radical matrix,Michael Howell,Fantasy,1903,30.15,2,60.3,Low,Mid,123,Classic,4.1683098591549275,Fiction,3,False,1
+111,Switchable full-range definition,Joseph Rivas,Mystery,1932,40.29,54,2175.66,Healthy,Premium,94,Classic,13.854810126582276,Fiction,3,False,1
+112,Distributed secondary software,Erik Reynolds,Romance,1969,8.02,21,168.42,Healthy,Budget,57,Mid-Century,-19.763513513513516,Fiction,3,False,1
+113,Versatile value-added structure,Jackson Hill,Science Fiction,1936,6.38,76,484.88,Overstock,Budget,90,Classic,-20.596309523809527,Fiction,3,False,1
+114,Open-architected scalable knowledge user,Mitchell Larson,Mystery,2016,7.28,2,14.56,Low,Budget,10,Recent,-19.155189873417722,Fiction,4,False,1
+115,Upgradable interactive emulation,Christopher Ross,Biography,2021,28.12,37,1040.44,Healthy,Mid,5,Recent,0.4530769230769245,Non-Fiction,3,False,1
+116,Multi-tiered foreground contingency,Jamie Gates,Fiction,1938,41.82,50,2091.0,Healthy,Premium,88,Classic,13.43866666666667,Fiction,3,False,1
+117,Self-enabling contextually-based frame,Lori Taylor,Science Fiction,1966,14.87,20,297.4,Healthy,Budget,60,Mid-Century,-12.106309523809527,Fiction,3,False,1
+118,Profound didactic leverage,Andrew Murphy,Fantasy,2017,5.52,22,121.44,Healthy,Budget,9,Recent,-20.46169014084507,Fiction,3,False,1
+119,Switchable modular moratorium,Tonya Saunders,Romance,2010,49.88,76,3790.88,Overstock,Premium,16,Modern,22.096486486486487,Fiction,3,False,1
+120,Integrated secondary access,Sheena Harris,Non-Fiction,1984,48.03,93,4466.79,Overstock,Premium,42,Mid-Century,19.262537313432837,Non-Fiction,3,False,1
+121,Switchable needs-based strategy,Richard Fisher,Biography,1957,42.47,38,1613.86,Healthy,Premium,69,Mid-Century,14.803076923076922,Non-Fiction,3,False,1
+122,Profound leadingedge capability,Mary French,Mystery,1992,30.75,17,522.75,Healthy,Mid,34,Modern,4.314810126582277,Fiction,3,False,1
+123,Enterprise-wide dedicated knowledge user,Jordan Merritt,Mystery,1938,37.6,16,601.6,Healthy,Premium,88,Classic,11.164810126582278,Fiction,4,False,1
+124,Seamless demand-driven focus group,Matthew Fuentes,Mystery,1968,27.1,11,298.1,Low,Mid,58,Mid-Century,0.6648101265822781,Fiction,4,False,1
+125,Public-key analyzing Graphic Interface,Abigail Madden,Fiction,1990,32.41,16,518.56,Healthy,Mid,36,Modern,4.028666666666666,Fiction,4,False,1
+126,Persevering national encoding,Paul Moore,Mystery,1949,25.33,78,1975.7399999999998,Overstock,Mid,77,Classic,-1.105189873417725,Fiction,3,False,1
+127,Business-focused real-time benchmark,David Nelson,Science Fiction,1997,11.66,0,0.0,Out of Stock,Budget,29,Modern,-15.316309523809526,Fiction,3,False,1
+128,Visionary modular productivity,Ruben Nichols,Romance,1949,24.04,35,841.4,Healthy,Mid,77,Classic,-3.7435135135135162,Fiction,3,False,1
+129,Decentralized multi-tasking data-warehouse,Dr. Kelly Armstrong,Romance,1959,40.74,29,1181.46,Healthy,Premium,67,Mid-Century,12.956486486486487,Fiction,3,False,1
+130,Realigned context-sensitive pricing structure,Jason Rodriguez,Fiction,2004,6.64,90,597.6,Overstock,Budget,22,Modern,-21.74133333333333,Fiction,4,False,1
+131,Proactive 6thgeneration methodology,Betty Carroll,Mystery,1902,27.28,11,300.08000000000004,Low,Mid,124,Classic,0.8448101265822778,Fiction,3,True,1
+132,Multi-lateral methodical implementation,Lauren Moore,Fantasy,1907,20.46,53,1084.38,Healthy,Mid,119,Classic,-5.52169014084507,Fiction,3,False,1
+133,Reduced discrete leverage,Zachary Buchanan,Mystery,1911,20.96,90,1886.4,Overstock,Mid,115,Classic,-5.4751898734177225,Fiction,3,False,1
+134,Polarized bandwidth-monitored throughput,Linda Newman,Fiction,1955,35.72,49,1750.28,Healthy,Premium,71,Mid-Century,7.3386666666666684,Fiction,3,False,1
+135,Customizable bi-directional focus group,Kristin Farley,Mystery,2001,15.13,83,1255.79,Overstock,Budget,25,Modern,-11.305189873417723,Fiction,4,False,1
+136,Stand-alone intangible installation,Morgan Mata,Romance,2012,9.89,84,830.76,Overstock,Budget,14,Modern,-17.893513513513515,Fiction,3,False,1
+137,Networked contextually-based encryption,Leslie Montoya,Biography,1942,26.33,1,26.33,Low,Mid,84,Classic,-1.3369230769230782,Non-Fiction,3,False,1
+138,Profound zero-defect knowledgebase,Carolyn Garcia,Fantasy,1978,24.77,8,198.16,Low,Mid,48,Mid-Century,-1.2116901408450715,Fiction,3,False,1
+139,Synergistic analyzing intranet,Robert Garcia,Biography,1923,35.4,51,1805.3999999999999,Healthy,Premium,103,Classic,7.733076923076922,Non-Fiction,3,False,2
+140,Assimilated asymmetric Local Area Network,Timothy Williams,Biography,2003,31.49,6,188.94,Low,Mid,23,Modern,3.823076923076922,Non-Fiction,5,False,2
+141,Exclusive hybrid monitoring,Dr. Heather Boyd,Romance,1909,49.42,36,1779.1200000000001,Healthy,Premium,117,Classic,21.636486486486486,Fiction,3,False,1
+142,Multi-tiered responsive parallelism,Amanda Wilson,Fiction,1940,48.96,11,538.5600000000001,Low,Premium,86,Classic,20.57866666666667,Fiction,3,False,1
+143,Networked multimedia support,Nancy Goodman,Fiction,2012,43.65,50,2182.5,Healthy,Premium,14,Modern,15.268666666666668,Fiction,3,False,1
+144,Future-proofed scalable software,Matthew Wolf,Fiction,1945,19.27,90,1734.3,Overstock,Budget,81,Classic,-9.11133333333333,Fiction,3,False,1
+145,Phased eco-centric array,Barry Bennett,Fantasy,1905,22.53,57,1284.21,Healthy,Mid,121,Classic,-3.45169014084507,Fiction,3,False,1
+146,Stand-alone hybrid framework,Ethan Kennedy,Non-Fiction,1903,14.5,91,1319.5,Overstock,Budget,123,Classic,-14.267462686567164,Non-Fiction,3,False,1
+147,Innovative empowering concept,Brad Vasquez,Science Fiction,1964,45.2,74,3344.8,Healthy,Premium,62,Mid-Century,18.223690476190477,Fiction,3,False,1
+148,Upgradable contextually-based hierarchy,Jared Reyes,Fantasy,1941,12.25,97,1188.25,Overstock,Budget,85,Classic,-13.731690140845071,Fiction,3,False,1
+149,Expanded explicit solution,Tonya Robertson,Biography,1957,17.09,73,1247.57,Healthy,Budget,69,Mid-Century,-10.576923076923077,Non-Fiction,3,False,1
+150,Phased logistical open system,Jenna Henderson,Biography,1952,31.95,32,1022.4,Healthy,Mid,74,Mid-Century,4.283076923076923,Non-Fiction,4,False,1
+151,Innovative real-time neural-net,David Miller,Non-Fiction,1998,33.87,38,1287.06,Healthy,Mid,28,Modern,5.102537313432833,Non-Fiction,3,False,2
+152,Advanced dynamic complexity,Elizabeth Ayala,Fantasy,1983,46.77,84,3928.6800000000003,Overstock,Premium,43,Mid-Century,20.788309859154932,Fiction,3,False,1
+153,Synergistic needs-based capability,Aaron Alvarez,Science Fiction,1950,8.05,52,418.6,Healthy,Budget,76,Mid-Century,-18.926309523809525,Fiction,3,False,1
+154,Horizontal hybrid forecast,Alexander Wallace,Mystery,1919,17.44,19,331.36,Healthy,Budget,107,Classic,-8.995189873417722,Fiction,3,False,1
+155,Optimized content-based standardization,Timothy Adams,Science Fiction,1901,49.96,88,4396.4800000000005,Overstock,Premium,125,Classic,22.983690476190475,Fiction,3,False,1
+156,Synergistic grid-enabled website,Brandon Black,Fiction,1953,31.68,34,1077.12,Healthy,Mid,73,Mid-Century,3.2986666666666693,Fiction,3,False,1
+157,Advanced didactic time-frame,Thomas Trujillo,Biography,2005,19.17,57,1092.69,Healthy,Budget,21,Modern,-8.496923076923075,Non-Fiction,3,False,1
+158,Digitized optimal intranet,James Silva,Mystery,1919,24.69,40,987.6,Healthy,Mid,107,Classic,-1.745189873417722,Fiction,3,False,1
+159,Proactive 5thgeneration middleware,Brandon Foster,Biography,1999,36.21,49,1774.29,Healthy,Premium,27,Modern,8.543076923076924,Non-Fiction,3,True,1
+160,Digitized cohesive emulation,Jared Cortez,Science Fiction,1924,34.48,65,2241.2,Healthy,Mid,102,Classic,7.503690476190471,Fiction,3,False,1
+161,Focused high-level strategy,Stephanie Sloan,Fantasy,1963,21.6,11,237.60000000000002,Low,Mid,63,Mid-Century,-4.38169014084507,Fiction,3,False,1
+162,Centralized maximized database,Tracy Pace,Mystery,1981,48.84,64,3125.76,Healthy,Premium,45,Mid-Century,22.40481012658228,Fiction,3,False,1
+163,Object-based eco-centric challenge,Douglas Mccarthy,Non-Fiction,1905,19.11,0,0.0,Out of Stock,Budget,121,Classic,-9.657462686567165,Non-Fiction,3,False,1
+164,Expanded scalable time-frame,Ashley Mason,Non-Fiction,2013,41.83,4,167.32,Low,Premium,13,Modern,13.062537313432834,Non-Fiction,3,False,1
+165,Exclusive uniform superstructure,Carl Cantrell,Mystery,1912,32.1,19,609.9,Healthy,Mid,114,Classic,5.664810126582278,Fiction,3,False,1
+166,Customizable discrete Graphical User Interface,Rebecca Alexander,Romance,1951,11.02,56,617.12,Healthy,Budget,75,Mid-Century,-16.763513513513516,Fiction,5,False,1
+167,User-friendly radical standardization,Leon Davis,Science Fiction,1954,36.02,55,1981.1000000000001,Healthy,Premium,72,Mid-Century,9.043690476190477,Fiction,3,False,1
+168,Vision-oriented radical capability,Tracy Parker,Mystery,2018,14.13,61,861.9300000000001,Healthy,Budget,8,Recent,-12.305189873417723,Fiction,3,False,1
+169,Networked tertiary approach,Margaret Moore,Biography,1963,23.57,45,1060.65,Healthy,Mid,63,Mid-Century,-4.096923076923076,Non-Fiction,3,False,1
+170,Optional stable matrix,Michael Wells,Non-Fiction,1947,11.28,62,699.36,Healthy,Budget,79,Classic,-17.487462686567163,Non-Fiction,3,False,1
+171,Integrated hybrid collaboration,Sarah Vincent,Science Fiction,2004,32.15,99,3182.85,Overstock,Mid,22,Modern,5.1736904761904725,Fiction,3,False,1
+172,Centralized homogeneous open system,Dennis Smith,Biography,1977,36.82,97,3571.54,Overstock,Premium,49,Mid-Century,9.153076923076924,Non-Fiction,4,False,1
+173,Ergonomic foreground Graphic Interface,Patrick Williams,Fiction,1948,6.07,100,607.0,Overstock,Budget,78,Classic,-22.31133333333333,Fiction,4,False,1
+174,Pre-emptive executive knowledge user,Rebecca Mann,Mystery,1951,37.83,18,680.9399999999999,Healthy,Premium,75,Mid-Century,11.394810126582275,Fiction,4,False,1
+175,Networked disintermediate projection,John Bradley,Biography,1910,32.85,39,1281.15,Healthy,Mid,116,Classic,5.183076923076925,Non-Fiction,3,False,1
+176,Fundamental system-worthy parallelism,Cameron Garcia,Fantasy,1924,16.11,52,837.72,Healthy,Budget,102,Classic,-9.871690140845072,Fiction,3,False,1
+177,Visionary exuding product,Christopher Johnson,Romance,1904,36.2,3,108.60000000000001,Low,Premium,122,Classic,8.416486486486487,Fiction,3,False,1
+178,Organized even-keeled conglomeration,Christopher Ray,Science Fiction,1970,27.89,31,864.59,Healthy,Mid,56,Mid-Century,0.9136904761904745,Fiction,3,False,1
+179,Innovative didactic capacity,Matthew Vazquez,Science Fiction,2009,48.21,66,3181.86,Healthy,Premium,17,Modern,21.233690476190475,Fiction,3,False,1
+180,Front-line discrete complexity,David Rodriguez,Science Fiction,2001,25.09,14,351.26,Low,Mid,25,Modern,-1.8863095238095262,Fiction,3,False,1
+181,Balanced object-oriented Graphic Interface,Dylan Christensen,Romance,1987,38.73,85,3292.0499999999997,Overstock,Premium,39,Mid-Century,10.946486486486481,Fiction,4,False,1
+182,Reduced bottom-line forecast,Virginia Butler,Mystery,2014,23.76,9,213.84,Low,Mid,12,Modern,-2.6751898734177217,Fiction,3,False,1
+183,Total exuding project,Richard Curtis,Mystery,2001,15.4,6,92.4,Low,Budget,25,Modern,-11.035189873417723,Fiction,3,False,1
+184,Enterprise-wide solution-oriented challenge,Megan Jones,Fantasy,1978,5.25,22,115.5,Healthy,Budget,48,Mid-Century,-20.73169014084507,Fiction,3,False,1
+185,Networked object-oriented definition,Kelly Vazquez,Fiction,1940,21.98,10,219.8,Low,Mid,86,Classic,-6.40133333333333,Fiction,3,False,1
+186,Sharable executive conglomeration,Pam Price,Mystery,1938,41.33,4,165.32,Low,Premium,88,Classic,14.894810126582275,Fiction,3,False,1
+187,Total well-modulated groupware,Kenneth Phillips,Fiction,1989,22.98,7,160.86,Low,Mid,37,Mid-Century,-5.40133333333333,Fiction,3,False,1
+188,Switchable value-added conglomeration,Clinton Mcintyre MD,Science Fiction,2014,20.14,73,1470.22,Healthy,Budget,12,Modern,-6.8363095238095255,Fiction,3,False,1
+189,Grass-roots eco-centric task-force,Brandon Munoz,Mystery,1989,13.65,88,1201.2,Overstock,Budget,37,Mid-Century,-12.785189873417723,Fiction,3,False,1
+190,Cross-platform even-keeled focus group,Andrew Parker,Science Fiction,2016,38.36,4,153.44,Low,Premium,10,Recent,11.383690476190473,Fiction,4,False,1
+191,Multi-layered 24hour infrastructure,Casey Moreno,Romance,1911,42.19,8,337.52,Low,Premium,115,Classic,14.406486486486482,Fiction,3,True,1
+192,Phased solution-oriented collaboration,Nicholas Roth,Romance,1930,48.37,71,3434.27,Healthy,Premium,96,Classic,20.586486486486482,Fiction,3,False,1
+193,Customer-focused tertiary methodology,Justin Garcia,Fantasy,1954,29.54,100,2954.0,Overstock,Mid,72,Mid-Century,3.558309859154928,Fiction,3,False,1
+194,Digitized content-based time-frame,Deborah White,Science Fiction,1982,33.88,64,2168.32,Healthy,Mid,44,Mid-Century,6.9036904761904765,Fiction,3,False,1
+195,Sharable tangible collaboration,Christian Ward,Biography,2021,11.63,20,232.60000000000002,Healthy,Budget,5,Recent,-16.036923076923074,Non-Fiction,3,False,1
+196,Phased context-sensitive task-force,Rachel Gibbs,Science Fiction,1934,6.69,24,160.56,Healthy,Budget,92,Classic,-20.286309523809525,Fiction,3,False,1
+197,Organized content-based core,Brandon Martin,Mystery,1980,43.03,9,387.27,Low,Premium,46,Mid-Century,16.594810126582278,Fiction,3,False,1
+198,Persevering tertiary product,Michael Lee,Biography,1917,22.38,80,1790.3999999999999,Overstock,Mid,109,Classic,-5.2869230769230775,Non-Fiction,3,False,1
+199,Configurable fault-tolerant interface,Mark Parker,Mystery,1923,42.81,1,42.81,Low,Premium,103,Classic,16.37481012658228,Fiction,3,False,1
+200,Right-sized modular synergy,Marie Smith,Science Fiction,1939,9.96,32,318.72,Healthy,Budget,87,Classic,-17.016309523809525,Fiction,3,False,1
+201,Secured 24/7 groupware,Alexander Smith,Non-Fiction,1915,37.25,11,409.75,Low,Premium,111,Classic,8.482537313432836,Non-Fiction,3,True,1
+202,Balanced optimal open architecture,Lindsey Johnson,Mystery,1964,12.26,32,392.32,Healthy,Budget,62,Mid-Century,-14.175189873417724,Fiction,4,False,1
+203,Self-enabling mobile software,Stephanie Frost,Non-Fiction,2003,27.22,52,1415.44,Healthy,Mid,23,Modern,-1.5474626865671652,Non-Fiction,3,False,1
+204,Business-focused foreground model,Heather Zavala,Romance,1921,26.52,59,1564.68,Healthy,Mid,105,Classic,-1.2635135135135158,Fiction,3,False,1
+205,De-engineered attitude-oriented software,Anthony Martin,Fantasy,1990,5.83,8,46.64,Low,Budget,36,Modern,-20.15169014084507,Fiction,3,False,1
+206,Digitized executive flexibility,Lisa Lopez,Non-Fiction,1960,38.01,84,3192.8399999999997,Overstock,Premium,66,Mid-Century,9.242537313432834,Non-Fiction,3,False,1
+207,Total intangible application,Michael Booker,Non-Fiction,1922,6.67,53,353.51,Healthy,Budget,104,Classic,-22.097462686567162,Non-Fiction,3,False,1
+208,Synergized intangible methodology,Ellen Doyle,Fantasy,1917,25.0,83,2075.0,Overstock,Mid,109,Classic,-0.9816901408450711,Fiction,3,False,1
+209,Distributed modular capability,Nicole Berger,Mystery,1979,48.67,63,3066.21,Healthy,Premium,47,Mid-Century,22.23481012658228,Fiction,3,False,1
+210,Centralized 6thgeneration model,Yolanda Mclean,Science Fiction,1971,40.93,51,2087.43,Healthy,Premium,55,Mid-Century,13.953690476190474,Fiction,3,True,1
+211,Centralized asymmetric data-warehouse,Dana Ibarra,Biography,1944,16.19,44,712.36,Healthy,Budget,82,Classic,-11.476923076923075,Non-Fiction,3,False,1
+212,Diverse 4thgeneration knowledge user,Lindsey Lucas,Science Fiction,1950,18.69,35,654.1500000000001,Healthy,Budget,76,Mid-Century,-8.286309523809525,Fiction,4,True,1
+213,Synchronized transitional alliance,Joseph Holt,Mystery,1903,6.79,35,237.65,Healthy,Budget,123,Classic,-19.645189873417724,Fiction,3,False,2
+214,Fundamental methodical open architecture,Jeffery Green,Fiction,2005,18.16,47,853.52,Healthy,Budget,21,Modern,-10.22133333333333,Fiction,4,False,1
+215,Organic 24/7 focus group,Marco Travis,Biography,1910,25.16,37,930.92,Healthy,Mid,116,Classic,-2.5069230769230764,Non-Fiction,4,True,1
+216,Down-sized mobile extranet,Mary Carter,Mystery,2019,24.63,92,2265.96,Overstock,Mid,7,Recent,-1.8051898734177243,Fiction,3,False,1
+217,Open-source 3rdgeneration secured line,Christina Terrell,Non-Fiction,2019,35.38,98,3467.2400000000002,Overstock,Premium,7,Recent,6.6125373134328385,Non-Fiction,4,True,1
+218,User-friendly tertiary forecast,Malik Stephens,Mystery,1948,5.36,34,182.24,Healthy,Budget,78,Classic,-21.075189873417724,Fiction,3,False,1
+219,Reactive bandwidth-monitored architecture,Michele Williams,Mystery,1961,20.9,32,668.8,Healthy,Mid,65,Mid-Century,-5.535189873417725,Fiction,3,False,1
+220,Multi-lateral zero-defect matrix,Nicole Hughes,Fiction,1904,16.51,60,990.6000000000001,Healthy,Budget,122,Classic,-11.871333333333329,Fiction,3,False,1
+221,Re-engineered solution-oriented extranet,Robert Castaneda,Biography,1988,24.81,2,49.62,Low,Mid,38,Mid-Century,-2.856923076923078,Non-Fiction,3,False,1
+222,Virtual fault-tolerant model,Scott Wells,Science Fiction,1928,29.59,75,2219.25,Healthy,Mid,98,Classic,2.613690476190474,Fiction,3,False,1
+223,Virtual holistic Internet solution,Lauren Merritt,Mystery,1944,6.52,95,619.4,Overstock,Budget,82,Classic,-19.915189873417724,Fiction,4,False,1
+224,Multi-channeled coherent protocol,Joseph Jensen,Non-Fiction,2007,42.15,80,3372.0,Overstock,Premium,19,Modern,13.382537313432834,Non-Fiction,3,False,2
+225,Synergized foreground website,Carrie Ware,Biography,1976,36.04,26,937.04,Healthy,Premium,50,Mid-Century,8.373076923076923,Non-Fiction,3,False,1
+226,Devolved optimizing leverage,Thomas Anderson,Fantasy,1913,27.22,68,1850.96,Healthy,Mid,113,Classic,1.2383098591549278,Fiction,3,False,1
+227,Centralized context-sensitive functionalities,Virginia Levine,Non-Fiction,1900,38.17,78,2977.26,Overstock,Premium,126,Classic,9.402537313432838,Non-Fiction,3,False,1
+228,Managed object-oriented hardware,Ashley Gonzalez,Romance,1975,30.75,5,153.75,Low,Mid,51,Mid-Century,2.9664864864864846,Fiction,3,False,1
+229,Managed hybrid array,Charles Smith,Romance,1965,20.46,78,1595.88,Overstock,Mid,61,Mid-Century,-7.3235135135135145,Fiction,3,False,1
+230,Optional cohesive methodology,Jerome Lee,Science Fiction,1977,6.1,59,359.9,Healthy,Budget,49,Mid-Century,-20.876309523809525,Fiction,3,False,1
+231,Polarized maximized challenge,Steven Davis,Non-Fiction,1986,9.37,84,787.0799999999999,Overstock,Budget,40,Mid-Century,-19.397462686567167,Non-Fiction,3,False,1
+232,Monitored 24/7 groupware,Vicki Mcgee,Science Fiction,1925,9.62,1,9.62,Low,Budget,101,Classic,-17.35630952380953,Fiction,3,True,1
+233,Team-oriented client-driven adapter,Adrian Avery,Mystery,2011,10.39,47,488.33000000000004,Healthy,Budget,15,Modern,-16.045189873417723,Fiction,3,False,1
+234,Total reciprocal monitoring,Reginald Chavez,Science Fiction,2006,7.15,9,64.35000000000001,Low,Budget,20,Modern,-19.826309523809527,Fiction,3,False,1
+235,Organized secondary protocol,Andrew Brown,Fantasy,1957,15.66,19,297.54,Healthy,Budget,69,Mid-Century,-10.321690140845071,Fiction,3,False,1
+236,Assimilated disintermediate ability,Christopher Anderson,Romance,1948,10.78,87,937.8599999999999,Overstock,Budget,78,Classic,-17.003513513513518,Fiction,3,False,1
+237,Down-sized holistic hardware,Paul Williams,Mystery,1905,40.43,42,1698.06,Healthy,Premium,121,Classic,13.994810126582276,Fiction,3,False,1
+238,Optimized even-keeled analyzer,Sherri Griffith,Fantasy,1975,48.97,72,3525.84,Healthy,Premium,51,Mid-Century,22.988309859154928,Fiction,3,False,1
+239,Devolved encompassing intranet,Linda Rasmussen,Science Fiction,1922,44.51,55,2448.0499999999997,Healthy,Premium,104,Classic,17.533690476190472,Fiction,3,False,1
+240,Stand-alone content-based hub,Lisa Ellis,Fantasy,1957,49.9,41,2045.8999999999999,Healthy,Premium,69,Mid-Century,23.918309859154927,Fiction,3,False,1
+241,Up-sized fault-tolerant hub,Taylor Wang,Fantasy,2015,14.06,38,534.28,Healthy,Budget,11,Recent,-11.92169014084507,Fiction,3,False,1
+242,Business-focused responsive parallelism,Amy Reyes,Mystery,1954,33.79,38,1284.02,Healthy,Mid,72,Mid-Century,7.354810126582276,Fiction,3,False,1
+243,Automated systemic toolset,Tiffany Conley,Fantasy,1953,8.87,65,576.55,Healthy,Budget,73,Mid-Century,-17.11169014084507,Fiction,3,False,1
+244,Managed radical superstructure,David Hoover,Science Fiction,1968,7.37,88,648.5600000000001,Overstock,Budget,58,Mid-Century,-19.606309523809525,Fiction,3,False,1
+245,Automated client-driven open architecture,Jose Brown,Non-Fiction,2000,16.06,18,289.08,Healthy,Budget,26,Modern,-12.707462686567165,Non-Fiction,4,False,1
+246,Visionary actuating ability,Paul Taylor,Biography,1940,7.43,98,728.14,Overstock,Budget,86,Classic,-20.236923076923077,Non-Fiction,3,False,1
+247,Innovative actuating instruction set,Ashley Hill,Science Fiction,1934,24.42,45,1098.9,Healthy,Mid,92,Classic,-2.5563095238095244,Fiction,4,False,1
+248,Cross-group responsive protocol,Cathy Knight,Science Fiction,2021,46.99,68,3195.32,Healthy,Premium,5,Recent,20.013690476190476,Fiction,3,False,1
+249,Fundamental national infrastructure,Nancy Austin,Fiction,1928,32.95,58,1911.1000000000001,Healthy,Mid,98,Classic,4.568666666666672,Fiction,3,False,1
+250,Devolved incremental intranet,Jessica Lopez,Science Fiction,1918,12.65,13,164.45000000000002,Low,Budget,108,Classic,-14.326309523809526,Fiction,3,False,1
+251,Seamless 5thgeneration challenge,Michelle Harris,Fiction,1906,8.87,98,869.2599999999999,Overstock,Budget,120,Classic,-19.511333333333333,Fiction,3,True,1
+252,Down-sized high-level encoding,Gabriela Russell MD,Fiction,1902,12.62,43,542.66,Healthy,Budget,124,Classic,-15.761333333333331,Fiction,3,False,1
+253,Horizontal didactic structure,Robert Rodriguez,Fiction,1961,11.66,21,244.86,Healthy,Budget,65,Mid-Century,-16.72133333333333,Fiction,3,False,1
+254,Team-oriented bandwidth-monitored project,Jacqueline Ramsey,Mystery,1916,42.57,100,4257.0,Overstock,Premium,110,Classic,16.134810126582277,Fiction,3,False,1
+255,Switchable impactful superstructure,Amber Wells,Science Fiction,1906,24.51,24,588.24,Healthy,Mid,120,Classic,-2.4663095238095245,Fiction,3,False,1
+256,Digitized multi-state circuit,Sarah Walker,Biography,1981,36.86,77,2838.22,Overstock,Premium,45,Mid-Century,9.193076923076923,Non-Fiction,3,False,1
+257,Multi-channeled 24/7 functionalities,William Pierce,Romance,1935,21.14,33,697.62,Healthy,Mid,91,Classic,-6.643513513513515,Fiction,3,True,1
+258,Robust systemic Graphical User Interface,Kyle Carter,Mystery,1916,9.95,6,59.699999999999996,Low,Budget,110,Classic,-16.485189873417724,Fiction,5,False,1
+259,Pre-emptive incremental secured line,Jason Perez,Science Fiction,1994,14.48,1,14.48,Low,Budget,32,Modern,-12.496309523809526,Fiction,4,False,1
+260,Business-focused methodical application,Brian King,Fiction,1907,49.59,10,495.90000000000003,Low,Premium,119,Classic,21.208666666666673,Fiction,3,False,1
+261,Intuitive content-based toolset,Christopher Fuentes,Science Fiction,1964,14.25,52,741.0,Healthy,Budget,62,Mid-Century,-12.726309523809526,Fiction,3,False,1
+262,Team-oriented content-based adapter,Dr. Kimberly Stevenson DVM,Biography,1979,21.02,86,1807.72,Overstock,Mid,47,Mid-Century,-6.646923076923077,Non-Fiction,3,False,1
+263,Right-sized bifurcated definition,Kayla Wilkinson,Fiction,1965,9.79,3,29.369999999999997,Low,Budget,61,Mid-Century,-18.59133333333333,Fiction,3,False,1
+264,De-engineered local interface,Wayne Hall,Biography,2015,20.51,47,963.97,Healthy,Mid,11,Recent,-7.156923076923075,Non-Fiction,3,False,1
+265,Adaptive homogeneous moratorium,Jennifer Johnson,Non-Fiction,1926,46.6,66,3075.6,Healthy,Premium,100,Classic,17.832537313432837,Non-Fiction,3,False,2
+266,Persevering disintermediate application,Jeremy Bailey,Non-Fiction,1927,33.29,92,3062.68,Overstock,Mid,99,Classic,4.522537313432835,Non-Fiction,3,False,1
+267,Expanded demand-driven database,Gary Williams,Biography,1905,37.49,24,899.76,Healthy,Premium,121,Classic,9.823076923076925,Non-Fiction,3,False,1
+268,Monitored 5thgeneration challenge,Billy Aguilar,Biography,1960,8.1,62,502.2,Healthy,Budget,66,Mid-Century,-19.566923076923075,Non-Fiction,3,True,1
+269,Decentralized disintermediate Internet solution,Jerry Fisher,Romance,1963,33.08,42,1389.36,Healthy,Mid,63,Mid-Century,5.296486486486483,Fiction,4,False,1
+270,Organized logistical architecture,Christopher Martinez,Romance,1919,13.17,25,329.25,Healthy,Budget,107,Classic,-14.613513513513515,Fiction,3,False,1
+271,Intuitive intangible circuit,Robin Mejia,Science Fiction,1974,22.08,82,1810.56,Overstock,Mid,52,Mid-Century,-4.896309523809528,Fiction,3,False,1
+272,Intuitive 4thgeneration intranet,Daniel Gillespie,Mystery,1959,5.16,79,407.64,Overstock,Budget,67,Mid-Century,-21.275189873417723,Fiction,3,True,1
+273,Devolved zero administration process improvement,Emily James,Romance,1929,12.43,23,285.89,Healthy,Budget,97,Classic,-15.353513513513516,Fiction,5,False,1
+274,Automated systemic functionalities,Matthew Thomas,Fiction,1903,48.8,72,3513.6,Healthy,Premium,123,Classic,20.418666666666667,Fiction,3,False,1
+275,Team-oriented dedicated attitude,Jeffrey Richardson,Biography,2006,25.83,91,2350.5299999999997,Overstock,Mid,20,Modern,-1.8369230769230782,Non-Fiction,3,False,1
+276,Profound radical access,Ryan Clark,Romance,1911,19.85,32,635.2,Healthy,Budget,115,Classic,-7.933513513513514,Fiction,3,False,1
+277,Progressive user-facing customer loyalty,Ashley Cunningham,Biography,1909,33.21,95,3154.9500000000003,Overstock,Mid,117,Classic,5.543076923076924,Non-Fiction,4,False,1
+278,Exclusive asymmetric installation,Benjamin Flores,Fiction,1901,48.61,69,3354.09,Healthy,Premium,125,Classic,20.22866666666667,Fiction,3,False,1
+279,Upgradable radical adapter,Elizabeth Wilson,Non-Fiction,2008,30.5,28,854.0,Healthy,Mid,18,Modern,1.732537313432836,Non-Fiction,3,False,1
+280,Balanced next generation forecast,Aaron Rangel,Non-Fiction,1977,16.78,97,1627.66,Overstock,Budget,49,Mid-Century,-11.987462686567163,Non-Fiction,4,False,1
+281,Fundamental object-oriented productivity,Robert Hatfield,Mystery,1931,16.34,83,1356.22,Overstock,Budget,95,Classic,-10.095189873417723,Fiction,3,False,1
+282,Configurable local emulation,Russell Castillo,Biography,2016,38.19,3,114.57,Low,Premium,10,Recent,10.523076923076921,Non-Fiction,3,False,1
+283,Phased value-added access,Jessica Johnson,Non-Fiction,1903,17.0,94,1598.0,Overstock,Budget,123,Classic,-11.767462686567164,Non-Fiction,3,False,1
+284,Progressive 24hour artificial intelligence,Peter Cabrera,Science Fiction,1906,15.21,99,1505.7900000000002,Overstock,Budget,120,Classic,-11.766309523809525,Fiction,4,True,1
+285,Devolved secondary function,Sheila Nelson,Science Fiction,1914,27.65,34,940.0999999999999,Healthy,Mid,112,Classic,0.6736904761904725,Fiction,3,False,1
+286,Sharable client-driven contingency,Joseph Crawford,Non-Fiction,1900,8.29,84,696.3599999999999,Overstock,Budget,126,Classic,-20.477462686567165,Non-Fiction,3,False,1
+287,Exclusive encompassing pricing structure,Cynthia Diaz,Science Fiction,1994,40.19,32,1286.08,Healthy,Premium,32,Modern,13.213690476190472,Fiction,4,False,1
+288,Re-contextualized real-time Graphic Interface,Erica Parker,Science Fiction,1908,27.91,9,251.19,Low,Mid,118,Classic,0.9336904761904741,Fiction,4,False,1
+289,Inverse asynchronous superstructure,Lacey Lang,Mystery,1959,20.12,66,1327.92,Healthy,Budget,67,Mid-Century,-6.315189873417722,Fiction,3,False,1
+290,Expanded analyzing forecast,Holly Golden,Mystery,1988,43.81,31,1358.1100000000001,Healthy,Premium,38,Mid-Century,17.37481012658228,Fiction,3,False,1
+291,Compatible impactful interface,Rachael Kelley,Biography,1957,7.77,13,101.00999999999999,Low,Budget,69,Mid-Century,-19.896923076923077,Non-Fiction,3,False,1
+292,Fully-configurable mission-critical artificial intelligence,Rachel Adkins,Mystery,2017,26.94,2,53.88,Low,Mid,9,Recent,0.504810126582278,Fiction,4,False,1
+293,Secured object-oriented secured line,Megan Kennedy,Fantasy,1955,17.93,58,1039.94,Healthy,Budget,71,Mid-Century,-8.051690140845071,Fiction,4,False,1
+294,Pre-emptive clear-thinking workforce,Craig Sanchez,Mystery,1964,42.53,29,1233.3700000000001,Healthy,Premium,62,Mid-Century,16.094810126582278,Fiction,3,False,1
+295,Persistent disintermediate artificial intelligence,Todd Davis,Non-Fiction,1977,28.66,65,1862.9,Healthy,Mid,49,Mid-Century,-0.10746268656716396,Non-Fiction,4,False,1
+296,Triple-buffered heuristic adapter,Jennifer Johnson,Non-Fiction,1949,11.49,49,563.01,Healthy,Budget,77,Classic,-17.277462686567162,Non-Fiction,3,False,2
+297,Advanced well-modulated architecture,Chad Craig,Fiction,2016,35.65,2,71.3,Low,Premium,10,Recent,7.268666666666668,Fiction,3,False,1
+298,Assimilated composite archive,Mark Gibson,Fiction,1957,46.66,62,2892.9199999999996,Healthy,Premium,69,Mid-Century,18.278666666666666,Fiction,3,False,1
+299,Centralized disintermediate array,Donald Wiggins,Fiction,1909,28.19,73,2057.87,Healthy,Mid,117,Classic,-0.19133333333332914,Fiction,3,False,1
+300,Integrated fresh-thinking toolset,Joseph Jensen,Non-Fiction,1962,26.87,77,2068.9900000000002,Overstock,Mid,64,Mid-Century,-1.897462686567163,Non-Fiction,3,False,2
+301,Polarized high-level installation,John Davidson,Fantasy,1975,21.66,77,1667.82,Overstock,Mid,51,Mid-Century,-4.321690140845071,Fiction,3,False,1
+302,Ergonomic leadingedge portal,James Curtis,Fiction,1981,28.67,92,2637.6400000000003,Overstock,Mid,45,Mid-Century,0.2886666666666713,Fiction,3,False,1
+303,Open-source background extranet,Meredith Miller,Romance,1968,6.57,77,505.89000000000004,Overstock,Budget,58,Mid-Century,-21.213513513513515,Fiction,3,False,1
+304,Front-line high-level emulation,Amber Joyce,Non-Fiction,1935,13.48,23,310.04,Healthy,Budget,91,Classic,-15.287462686567164,Non-Fiction,3,False,1
+305,Down-sized bandwidth-monitored open system,Susan Robbins,Fantasy,1999,31.66,27,854.82,Healthy,Mid,27,Modern,5.678309859154929,Fiction,4,False,1
+306,Phased didactic product,Elizabeth Koch,Biography,1988,43.92,56,2459.52,Healthy,Premium,38,Mid-Century,16.253076923076925,Non-Fiction,3,False,1
+307,Expanded local infrastructure,Valerie Moore,Mystery,1914,14.43,7,101.00999999999999,Low,Budget,112,Classic,-12.005189873417724,Fiction,3,False,1
+308,Expanded maximized collaboration,Amanda Moore,Romance,2009,20.75,35,726.25,Healthy,Mid,17,Modern,-7.033513513513515,Fiction,3,False,1
+309,Mandatory homogeneous ability,George Sanchez,Fantasy,1939,11.74,77,903.98,Overstock,Budget,87,Classic,-14.241690140845071,Fiction,3,False,1
+310,Reduced well-modulated database,Raymond Nicholson,Non-Fiction,2021,47.92,40,1916.8000000000002,Healthy,Premium,5,Recent,19.152537313432838,Non-Fiction,3,False,1
+311,Profit-focused static intranet,Kaitlyn Mills,Biography,1903,32.28,48,1549.44,Healthy,Mid,123,Classic,4.613076923076925,Non-Fiction,3,False,1
+312,Balanced multi-state monitoring,Clayton Garcia DDS,Biography,1946,36.47,13,474.11,Low,Premium,80,Classic,8.803076923076922,Non-Fiction,3,False,1
+313,Profound client-driven paradigm,Nicole Olson,Non-Fiction,1997,47.16,53,2499.48,Healthy,Premium,29,Modern,18.392537313432832,Non-Fiction,3,False,1
+314,Decentralized discrete archive,Jordan Holt,Romance,1914,9.59,74,709.66,Healthy,Budget,112,Classic,-18.193513513513516,Fiction,3,False,1
+315,Virtual exuding Internet solution,Anne George,Fiction,2012,42.9,40,1716.0,Healthy,Premium,14,Modern,14.518666666666668,Fiction,4,False,1
+316,Multi-tiered client-server methodology,Rebecca Chavez,Fantasy,1992,8.81,74,651.94,Healthy,Budget,34,Modern,-17.171690140845072,Fiction,3,False,1
+317,Upgradable client-driven ability,Patricia Kennedy,Science Fiction,1961,29.2,13,379.59999999999997,Low,Mid,65,Mid-Century,2.223690476190473,Fiction,3,False,1
+318,Cloned upward-trending installation,Sherry Kim,Fantasy,1921,40.11,94,3770.34,Overstock,Premium,105,Classic,14.128309859154928,Fiction,3,False,1
+319,Distributed disintermediate groupware,Michael Mckenzie,Fantasy,1964,42.61,50,2130.5,Healthy,Premium,62,Mid-Century,16.62830985915493,Fiction,3,False,1
+320,Ergonomic clear-thinking interface,Judith Gutierrez,Fantasy,1950,5.07,55,278.85,Healthy,Budget,76,Mid-Century,-20.91169014084507,Fiction,3,False,1
+321,Polarized optimizing moratorium,Amanda Savage,Biography,1911,24.32,16,389.12,Healthy,Mid,115,Classic,-3.3469230769230762,Non-Fiction,3,False,1
+322,Customizable object-oriented paradigm,Gail Lawson,Non-Fiction,1932,26.49,42,1112.58,Healthy,Mid,94,Classic,-2.2774626865671657,Non-Fiction,3,False,1
+323,Balanced dynamic project,Kelly Hopkins,Biography,1976,35.83,2,71.66,Low,Premium,50,Mid-Century,8.163076923076922,Non-Fiction,3,False,1
+324,Diverse dynamic contingency,James Duran,Fiction,1993,46.08,23,1059.84,Healthy,Premium,33,Modern,17.698666666666668,Fiction,3,False,1
+325,Proactive secondary help-desk,William Drake,Romance,1981,40.4,50,2020.0,Healthy,Premium,45,Mid-Century,12.616486486486483,Fiction,3,False,1
+326,Networked composite Internet solution,Victoria Wilson,Non-Fiction,1903,15.15,78,1181.7,Overstock,Budget,123,Classic,-13.617462686567164,Non-Fiction,4,False,1
+327,Implemented zero-defect product,Kim Lee,Fiction,1984,21.4,29,620.5999999999999,Healthy,Mid,42,Mid-Century,-6.981333333333332,Fiction,3,False,1
+328,Sharable intermediate task-force,Andrew Cervantes,Science Fiction,1940,10.26,28,287.28,Healthy,Budget,86,Classic,-16.716309523809528,Fiction,3,False,1
+329,Multi-tiered dedicated encryption,Jacob Fischer,Fiction,1973,38.49,27,1039.23,Healthy,Premium,53,Mid-Century,10.108666666666672,Fiction,3,False,1
+330,Assimilated user-facing approach,Roy Wolf,Biography,1990,32.02,25,800.5000000000001,Healthy,Mid,36,Modern,4.353076923076927,Non-Fiction,3,False,1
+331,Profit-focused systematic project,Dennis Hooper,Fiction,1936,15.36,89,1367.04,Overstock,Budget,90,Classic,-13.021333333333331,Fiction,3,False,1
+332,Quality-focused mobile migration,Tanya Brandt,Biography,1968,49.08,17,834.36,Healthy,Premium,58,Mid-Century,21.413076923076922,Non-Fiction,3,False,1
+333,Advanced responsive extranet,Mark Chavez DDS,Fantasy,1959,27.76,29,805.0400000000001,Healthy,Mid,67,Mid-Century,1.7783098591549305,Fiction,3,False,1
+334,Synergistic fault-tolerant attitude,Robert Bullock,Mystery,1913,35.68,88,3139.84,Overstock,Premium,113,Classic,9.244810126582276,Fiction,3,False,1
+335,Adaptive bi-directional implementation,Alexandra Cox,Romance,1938,47.29,23,1087.67,Healthy,Premium,88,Classic,19.506486486486484,Fiction,3,False,1
+336,Organized high-level algorithm,Grace Waller,Fantasy,2006,24.08,26,626.0799999999999,Healthy,Mid,20,Modern,-1.9016901408450728,Fiction,3,False,1
+337,Progressive impactful structure,Karen Moreno,Fantasy,1901,34.28,44,1508.3200000000002,Healthy,Mid,125,Classic,8.29830985915493,Fiction,3,False,1
+338,Seamless analyzing encoding,Kevin Garcia,Mystery,1949,10.17,61,620.37,Healthy,Budget,77,Classic,-16.265189873417725,Fiction,3,False,1
+339,Centralized uniform extranet,Steven Mcdonald,Romance,2014,43.51,68,2958.68,Healthy,Premium,12,Modern,15.726486486486483,Fiction,3,False,1
+340,Proactive system-worthy orchestration,Robert Scott,Mystery,1907,49.98,88,4398.24,Overstock,Premium,119,Classic,23.544810126582274,Fiction,3,False,1
+341,Robust multimedia support,Scott Murphy,Non-Fiction,1933,19.59,42,822.78,Healthy,Budget,93,Classic,-9.177462686567164,Non-Fiction,3,False,1
+342,Digitized regional monitoring,Kenneth Finley,Fiction,1969,17.11,84,1437.24,Overstock,Budget,57,Mid-Century,-11.271333333333331,Fiction,3,False,1
+343,De-engineered grid-enabled secured line,Marissa Smith,Mystery,2006,43.03,86,3700.58,Overstock,Premium,20,Modern,16.594810126582278,Fiction,4,False,1
+344,Optimized holistic approach,Brittney Brown,Romance,1990,39.63,27,1070.01,Healthy,Premium,36,Modern,11.846486486486487,Fiction,3,False,1
+345,Function-based disintermediate intranet,Michael Johnson,Science Fiction,1920,25.89,78,2019.42,Overstock,Mid,106,Classic,-1.0863095238095255,Fiction,3,False,2
+346,Object-based asynchronous moratorium,Jennifer Oliver,Fantasy,1965,9.97,23,229.31,Healthy,Budget,61,Mid-Century,-16.01169014084507,Fiction,3,False,1
+347,Synergistic exuding website,Angelica Elliott,Mystery,1906,6.1,86,524.6,Overstock,Budget,120,Classic,-20.335189873417725,Fiction,3,False,1
+348,Object-based contextually-based model,Amber Patterson,Romance,1907,12.62,22,277.64,Healthy,Budget,119,Classic,-15.163513513513516,Fiction,3,False,1
+349,Monitored interactive focus group,Thomas Chung,Non-Fiction,2013,44.36,51,2262.36,Healthy,Premium,13,Modern,15.592537313432835,Non-Fiction,4,False,1
+350,Exclusive 24hour groupware,Brian Baker,Romance,2008,31.67,49,1551.8300000000002,Healthy,Mid,18,Modern,3.8864864864864863,Fiction,3,True,1
+351,Decentralized demand-driven middleware,Carmen Johnson,Fantasy,1972,34.98,42,1469.1599999999999,Healthy,Premium,54,Mid-Century,8.998309859154926,Fiction,3,False,1
+352,Intuitive intermediate paradigm,Scott Bowman MD,Science Fiction,1927,6.01,97,582.97,Overstock,Budget,99,Classic,-20.966309523809528,Fiction,3,False,1
+353,Public-key intangible frame,Katherine Fry,Romance,1984,46.97,41,1925.77,Healthy,Premium,42,Mid-Century,19.186486486486483,Fiction,3,False,1
+354,Enhanced holistic solution,Jeremy Hughes,Mystery,1927,21.09,41,864.6899999999999,Healthy,Mid,99,Classic,-5.3451898734177234,Fiction,3,False,1
+355,Reduced systematic forecast,Christine Martin,Romance,1987,8.1,34,275.4,Healthy,Budget,39,Mid-Century,-19.683513513513518,Fiction,3,False,1
+356,Front-line modular moratorium,Timothy Williams,Biography,1957,25.65,44,1128.6,Healthy,Mid,69,Mid-Century,-2.016923076923078,Non-Fiction,3,False,2
+357,Intuitive value-added product,Hunter Odom,Non-Fiction,1983,11.85,27,319.95,Healthy,Budget,43,Mid-Century,-16.917462686567163,Non-Fiction,3,False,1
+358,Right-sized intangible infrastructure,Stephanie Clayton,Biography,1962,7.18,29,208.22,Healthy,Budget,64,Mid-Century,-20.486923076923077,Non-Fiction,3,False,1
+359,Secured maximized time-frame,Megan Burton,Romance,1970,28.19,99,2790.81,Overstock,Mid,56,Mid-Century,0.4064864864864859,Fiction,3,False,1
+360,Profound tertiary encoding,Jennifer Jones,Non-Fiction,2020,49.34,73,3601.82,Healthy,Premium,6,Recent,20.57253731343284,Non-Fiction,3,False,1
+361,Optional object-oriented pricing structure,Jenna Johnson,Romance,1957,39.75,71,2822.25,Healthy,Premium,69,Mid-Century,11.966486486486485,Fiction,4,False,1
+362,Profit-focused multimedia throughput,Andrea Lucas,Fiction,1933,29.43,64,1883.52,Healthy,Mid,93,Classic,1.0486666666666693,Fiction,3,False,1
+363,Proactive explicit capability,Tony Curtis,Romance,1915,7.48,52,388.96000000000004,Healthy,Budget,111,Classic,-20.303513513513515,Fiction,3,False,1
+364,Persevering scalable leverage,Angel Shepherd,Science Fiction,1923,43.82,86,3768.52,Overstock,Premium,103,Classic,16.843690476190474,Fiction,3,False,1
+365,Synchronized impactful synergy,Megan Gutierrez,Science Fiction,1955,10.64,99,1053.3600000000001,Overstock,Budget,71,Mid-Century,-16.336309523809526,Fiction,3,False,1
+366,Re-contextualized national secured line,Robert Wilson,Fiction,1922,13.1,4,52.4,Low,Budget,104,Classic,-15.28133333333333,Fiction,4,False,1
+367,Universal analyzing support,Eric Taylor,Fiction,1940,29.32,35,1026.2,Healthy,Mid,86,Classic,0.9386666666666699,Fiction,3,False,1
+368,Stand-alone logistical installation,Elizabeth Williams,Biography,1913,44.6,97,4326.2,Overstock,Premium,113,Classic,16.933076923076925,Non-Fiction,3,False,1
+369,Diverse responsive focus group,Ashley Chavez,Biography,1966,22.65,100,2265.0,Overstock,Mid,60,Mid-Century,-5.016923076923078,Non-Fiction,4,False,1
+370,Synergistic user-facing frame,David Olson,Non-Fiction,1977,43.91,97,4259.2699999999995,Overstock,Premium,49,Mid-Century,15.142537313432832,Non-Fiction,3,False,1
+371,Multi-tiered methodical paradigm,Vicki Vance,Non-Fiction,1959,17.4,43,748.1999999999999,Healthy,Budget,67,Mid-Century,-11.367462686567166,Non-Fiction,3,False,1
+372,Realigned mobile focus group,Michael Jackson,Fiction,1905,17.73,42,744.66,Healthy,Budget,121,Classic,-10.65133333333333,Fiction,4,False,1
+373,Exclusive dynamic approach,Michelle Mercado,Fiction,1911,39.09,49,1915.41,Healthy,Premium,115,Classic,10.708666666666673,Fiction,3,False,1
+374,Operative non-volatile parallelism,Wendy Walker,Science Fiction,1987,24.26,72,1746.72,Healthy,Mid,39,Mid-Century,-2.7163095238095245,Fiction,3,False,1
+375,Fully-configurable disintermediate solution,Cynthia Jones,Mystery,1993,34.15,55,1878.25,Healthy,Mid,33,Modern,7.714810126582275,Fiction,3,False,1
+376,Mandatory full-range middleware,Debra Horn,Romance,1997,29.26,76,2223.76,Overstock,Mid,29,Modern,1.4764864864864862,Fiction,3,False,1
+377,Realigned 6thgeneration infrastructure,Jennifer Hughes,Mystery,2007,39.79,55,2188.45,Healthy,Premium,19,Modern,13.354810126582276,Fiction,3,True,1
+378,Future-proofed heuristic function,Samantha Mcclain,Romance,1903,6.01,0,0.0,Out of Stock,Budget,123,Classic,-21.773513513513514,Fiction,3,False,1
+379,Digitized zero-defect access,Angela Stewart,Non-Fiction,1916,5.7,95,541.5,Overstock,Budget,110,Classic,-23.067462686567165,Non-Fiction,3,False,1
+380,Universal fault-tolerant array,Michael Johnson,Science Fiction,1984,13.17,78,1027.26,Overstock,Budget,42,Mid-Century,-13.806309523809526,Fiction,3,False,2
+381,Total foreground alliance,Anthony Wilson,Non-Fiction,1977,10.6,14,148.4,Low,Budget,49,Mid-Century,-18.167462686567163,Non-Fiction,3,False,1
+382,Implemented background approach,Megan King,Romance,2012,33.19,27,896.1299999999999,Healthy,Mid,14,Modern,5.406486486486482,Fiction,3,False,1
+383,Optional clear-thinking task-force,Samuel Morales,Mystery,1927,42.17,71,2994.07,Healthy,Premium,99,Classic,15.734810126582278,Fiction,3,False,1
+384,Multi-channeled needs-based intranet,Molly Roberts,Romance,1911,33.92,46,1560.3200000000002,Healthy,Mid,115,Classic,6.136486486486486,Fiction,3,False,1
+385,Right-sized holistic productivity,Geoffrey Burnett,Fantasy,1962,27.25,65,1771.25,Healthy,Mid,64,Mid-Century,1.2683098591549289,Fiction,3,False,1
+386,Synchronized 24/7 analyzer,Dawn Hart,Romance,1944,6.36,71,451.56,Healthy,Budget,82,Classic,-21.423513513513516,Fiction,3,True,1
+387,Grass-roots disintermediate analyzer,Amber Davis,Non-Fiction,1979,47.42,6,284.52,Low,Premium,47,Mid-Century,18.652537313432838,Non-Fiction,3,False,1
+388,Distributed transitional solution,Marilyn Camacho,Science Fiction,1917,26.62,5,133.1,Low,Mid,109,Classic,-0.3563095238095251,Fiction,3,False,1
+389,Robust holistic solution,Jennifer Nelson,Romance,1928,25.39,89,2259.71,Overstock,Mid,98,Classic,-2.393513513513515,Fiction,3,False,1
+390,Versatile mission-critical customer loyalty,Rachel Case,Biography,1947,39.96,35,1398.6000000000001,Healthy,Premium,79,Classic,12.293076923076924,Non-Fiction,4,False,1
+391,Face-to-face 6thgeneration attitude,Erica Olson,Romance,2009,33.42,35,1169.7,Healthy,Mid,17,Modern,5.636486486486486,Fiction,3,True,1
+392,Horizontal hybrid emulation,Jeanne Brown,Fantasy,1963,35.52,86,3054.7200000000003,Overstock,Premium,63,Mid-Century,9.538309859154932,Fiction,3,False,1
+393,Triple-buffered multimedia access,Nathan Ashley,Fantasy,1987,44.0,44,1936.0,Healthy,Premium,39,Mid-Century,18.01830985915493,Fiction,3,False,1
+394,Integrated well-modulated Graphic Interface,Karen Reese,Fantasy,1994,27.15,59,1601.85,Healthy,Mid,32,Modern,1.1683098591549275,Fiction,4,False,1
+395,Proactive impactful attitude,Travis Thompson,Non-Fiction,1945,34.05,19,646.9499999999999,Healthy,Mid,81,Classic,5.282537313432833,Non-Fiction,3,False,1
+396,Assimilated local complexity,Paul Smith,Mystery,1967,22.34,97,2166.98,Overstock,Mid,59,Mid-Century,-4.0951898734177234,Fiction,3,False,1
+397,Object-based secondary emulation,Angela Richard,Science Fiction,1969,28.15,50,1407.5,Healthy,Mid,57,Mid-Century,1.1736904761904725,Fiction,3,False,1
+398,Programmable context-sensitive forecast,Evelyn Cox,Mystery,1998,33.41,50,1670.4999999999998,Healthy,Mid,28,Modern,6.974810126582273,Fiction,3,False,1
+399,Distributed regional collaboration,Juan Reynolds,Biography,2007,14.34,25,358.5,Healthy,Budget,19,Modern,-13.326923076923077,Non-Fiction,3,False,1
+400,Multi-channeled context-sensitive adapter,Jeremiah Dyer,Fantasy,1915,34.57,47,1624.79,Healthy,Mid,111,Classic,8.58830985915493,Fiction,3,False,1
+401,Managed eco-centric hierarchy,Debbie Lopez,Mystery,1997,31.72,37,1173.6399999999999,Healthy,Mid,29,Modern,5.284810126582276,Fiction,3,False,1
+402,Streamlined multimedia capability,Anthony Vaughn,Mystery,1982,21.38,24,513.12,Healthy,Mid,44,Mid-Century,-5.055189873417724,Fiction,3,False,1
+403,Persevering incremental strategy,David Miller,Fiction,1928,15.01,82,1230.82,Overstock,Budget,98,Classic,-13.37133333333333,Fiction,3,False,2
+404,Face-to-face multi-tasking Internet solution,Kevin Pittman,Mystery,1915,15.65,69,1079.8500000000001,Healthy,Budget,111,Classic,-10.785189873417723,Fiction,4,False,1
+405,Fundamental regional capacity,Samantha Hawkins,Mystery,1916,7.42,98,727.16,Overstock,Budget,110,Classic,-19.015189873417725,Fiction,3,False,1
+406,De-engineered methodical capacity,James Gonzalez,Fiction,2006,35.79,50,1789.5,Healthy,Premium,20,Modern,7.408666666666669,Fiction,3,False,1
+407,Mandatory executive groupware,Michelle Bell,Romance,1947,42.19,50,2109.5,Healthy,Premium,79,Classic,14.406486486486482,Fiction,3,False,1
+408,Decentralized tertiary customer loyalty,William Roberts,Fiction,1946,10.07,2,20.14,Low,Budget,80,Classic,-18.31133333333333,Fiction,4,False,1
+409,Innovative directional project,Jerry Burch,Mystery,1941,21.56,49,1056.4399999999998,Healthy,Mid,85,Classic,-4.875189873417725,Fiction,3,False,1
+410,Team-oriented tangible ability,Veronica Hebert,Science Fiction,2005,44.33,42,1861.86,Healthy,Premium,21,Modern,17.353690476190472,Fiction,3,False,1
+411,Profit-focused solution-oriented open system,Aaron Hall Jr.,Romance,2012,15.03,83,1247.49,Overstock,Budget,14,Modern,-12.753513513513516,Fiction,4,False,1
+412,Profound zero-defect process improvement,Lisa Alexander,Biography,1921,9.83,5,49.15,Low,Budget,105,Classic,-17.836923076923078,Non-Fiction,4,False,1
+413,Cross-platform grid-enabled capacity,Kimberly James,Fantasy,1997,10.35,89,921.15,Overstock,Budget,29,Modern,-15.631690140845071,Fiction,3,False,1
+414,Organized directional Internet solution,Amanda Carrillo,Fiction,1999,22.55,93,2097.15,Overstock,Mid,27,Modern,-5.83133333333333,Fiction,4,False,1
+415,Enhanced next generation standardization,Anthony Nguyen,Fantasy,1976,29.51,18,531.1800000000001,Healthy,Mid,50,Mid-Century,3.5283098591549305,Fiction,4,False,1
+416,Expanded maximized portal,Tina Stevenson,Science Fiction,2018,49.1,96,4713.6,Overstock,Premium,8,Recent,22.123690476190475,Fiction,3,False,1
+417,Persistent radical neural-net,Christopher Jones,Science Fiction,1945,46.61,48,2237.2799999999997,Healthy,Premium,81,Classic,19.633690476190473,Fiction,3,False,1
+418,Proactive client-driven knowledgebase,Jeremy Ware,Fantasy,1927,31.88,83,2646.04,Overstock,Mid,99,Classic,5.898309859154928,Fiction,3,False,1
+419,Enterprise-wide multimedia initiative,Theresa Rice,Non-Fiction,1981,9.28,25,231.99999999999997,Healthy,Budget,45,Mid-Century,-19.487462686567163,Non-Fiction,3,False,1
+420,Proactive radical application,Kevin Mosley,Biography,1907,33.14,35,1159.9,Healthy,Mid,119,Classic,5.473076923076924,Non-Fiction,3,False,1
+421,Exclusive zero administration superstructure,John Pearson,Fiction,1901,40.05,58,2322.8999999999996,Healthy,Premium,125,Classic,11.668666666666667,Fiction,4,False,1
+422,Grass-roots systematic moderator,Joyce Patton,Fantasy,1919,45.91,39,1790.4899999999998,Healthy,Premium,107,Classic,19.928309859154925,Fiction,3,False,1
+423,Implemented systematic leverage,Daisy Johnson,Romance,1943,25.63,14,358.82,Low,Mid,83,Classic,-2.1535135135135164,Fiction,3,False,1
+424,Object-based secondary knowledgebase,Eric Shepherd,Mystery,1935,40.5,84,3402.0,Overstock,Premium,91,Classic,14.064810126582277,Fiction,3,False,1
+425,Synergized analyzing solution,Tammy Cervantes,Non-Fiction,1990,24.23,45,1090.35,Healthy,Mid,36,Modern,-4.537462686567164,Non-Fiction,3,False,1
+426,Triple-buffered upward-trending artificial intelligence,John Shannon,Biography,2021,32.82,98,3216.36,Overstock,Mid,5,Recent,5.153076923076924,Non-Fiction,4,False,1
+427,Ergonomic zero-defect software,Denise Mclaughlin,Fantasy,1965,18.0,46,828.0,Healthy,Budget,61,Mid-Century,-7.981690140845071,Fiction,3,False,1
+428,Innovative asymmetric utilization,Darryl Price,Romance,1966,22.73,66,1500.18,Healthy,Mid,60,Mid-Century,-5.053513513513515,Fiction,3,False,1
+429,Cross-platform 24hour artificial intelligence,Dawn Coleman,Romance,2002,42.58,95,4045.1,Overstock,Premium,24,Modern,14.796486486486483,Fiction,4,True,1
+430,Quality-focused methodical matrix,Dennis Hernandez,Mystery,1922,11.9,76,904.4,Overstock,Budget,104,Classic,-14.535189873417723,Fiction,3,False,1
+431,Synergized fresh-thinking monitoring,Christopher Dixon,Romance,1965,19.48,31,603.88,Healthy,Budget,61,Mid-Century,-8.303513513513515,Fiction,3,False,1
+432,Horizontal disintermediate alliance,Rodney Ward,Non-Fiction,1951,8.84,55,486.2,Healthy,Budget,75,Mid-Century,-19.927462686567164,Non-Fiction,3,False,1
+433,Configurable 3rdgeneration synergy,Teresa Bell,Fantasy,1944,22.09,81,1789.29,Overstock,Mid,82,Classic,-3.8916901408450713,Fiction,3,True,1
+434,Monitored value-added focus group,Mary Pollard,Science Fiction,1942,45.58,4,182.32,Low,Premium,84,Classic,18.603690476190472,Fiction,4,False,1
+435,Inverse grid-enabled attitude,Kara Schwartz,Fantasy,1939,27.76,10,277.6,Low,Mid,87,Classic,1.7783098591549305,Fiction,3,False,1
+436,Sharable heuristic conglomeration,Garrett Campbell,Mystery,1916,15.9,54,858.6,Healthy,Budget,110,Classic,-10.535189873417723,Fiction,3,False,1
+437,Customizable directional matrices,Alyssa Lopez,Fiction,1960,44.29,7,310.03,Low,Premium,66,Mid-Century,15.908666666666669,Fiction,3,False,1
+438,Synchronized mission-critical process improvement,Samantha Stewart,Science Fiction,1913,33.39,82,2737.98,Overstock,Mid,113,Classic,6.4136904761904745,Fiction,4,False,1
+439,Monitored eco-centric framework,Kelly Rodriguez,Fiction,1970,16.0,94,1504.0,Overstock,Budget,56,Mid-Century,-12.38133333333333,Fiction,3,False,1
+440,Ergonomic disintermediate project,Jill Padilla,Non-Fiction,2000,27.42,68,1864.5600000000002,Healthy,Mid,26,Modern,-1.3474626865671624,Non-Fiction,3,False,1
+441,Streamlined 6thgeneration collaboration,Susan Reeves,Science Fiction,2013,40.72,65,2646.7999999999997,Healthy,Premium,13,Modern,13.743690476190473,Fiction,3,True,1
+442,Enhanced grid-enabled budgetary management,Betty Cross,Non-Fiction,1993,48.48,93,4508.639999999999,Overstock,Premium,33,Modern,19.712537313432833,Non-Fiction,4,False,1
+443,Down-sized radical orchestration,Crystal Hall,Non-Fiction,1987,44.05,89,3920.45,Overstock,Premium,39,Mid-Century,15.282537313432833,Non-Fiction,3,False,1
+444,Open-source radical capability,Victoria Galloway,Romance,1907,12.73,26,330.98,Healthy,Budget,119,Classic,-15.053513513513515,Fiction,3,False,1
+445,Advanced reciprocal time-frame,Pamela Crawford,Non-Fiction,2007,13.61,71,966.31,Healthy,Budget,19,Modern,-15.157462686567165,Non-Fiction,3,False,1
+446,Open-architected 3rdgeneration budgetary management,Carolyn Schmidt,Science Fiction,1909,34.49,7,241.43,Low,Mid,117,Classic,7.513690476190476,Fiction,4,True,1
+447,Enterprise-wide empowering circuit,Steven Hutchinson,Mystery,1906,36.25,9,326.25,Low,Premium,120,Classic,9.814810126582277,Fiction,3,False,1
+448,Digitized uniform Internet solution,Douglas Malone,Mystery,1929,6.26,70,438.2,Healthy,Budget,97,Classic,-20.17518987341772,Fiction,4,False,1
+449,Universal homogeneous adapter,Gina Lopez,Romance,1966,40.17,1,40.17,Low,Premium,60,Mid-Century,12.386486486486486,Fiction,3,False,1
+450,Reactive high-level framework,Miguel Smith,Non-Fiction,1935,45.75,18,823.5,Healthy,Premium,91,Classic,16.982537313432836,Non-Fiction,3,False,1
+451,Re-contextualized logistical throughput,Danielle Alvarez,Romance,2009,5.63,87,489.81,Overstock,Budget,17,Modern,-22.153513513513516,Fiction,3,False,1
+452,Vision-oriented 5thgeneration analyzer,Amber Hayden,Romance,1909,40.78,5,203.9,Low,Premium,117,Classic,12.996486486486486,Fiction,3,True,1
+453,Optional 6thgeneration task-force,Jesse Morgan,Non-Fiction,1996,48.55,65,3155.75,Healthy,Premium,30,Modern,19.782537313432833,Non-Fiction,3,True,1
+454,Stand-alone methodical implementation,Kim Wilson,Biography,1940,9.56,94,898.6400000000001,Overstock,Budget,86,Classic,-18.106923076923074,Non-Fiction,3,False,1
+455,Diverse zero tolerance service-desk,Ashley Jackson,Romance,1960,27.03,55,1486.65,Healthy,Mid,66,Mid-Century,-0.7535135135135143,Fiction,4,False,1
+456,User-centric composite projection,Jordan West,Romance,1991,20.11,37,744.0699999999999,Healthy,Budget,35,Modern,-7.673513513513516,Fiction,3,False,1
+457,Configurable disintermediate extranet,Melissa Lewis,Mystery,1953,28.22,2,56.44,Low,Mid,73,Mid-Century,1.7848101265822756,Fiction,3,False,1
+458,Cross-group analyzing matrix,Nancy Griffith,Fiction,1914,37.28,53,1975.8400000000001,Healthy,Premium,112,Classic,8.89866666666667,Fiction,3,False,1
+459,Customizable optimal infrastructure,Robert Garcia,Mystery,2013,35.77,45,1609.65,Healthy,Premium,13,Modern,9.33481012658228,Fiction,3,False,2
+460,Optimized human-resource forecast,Rachel Travis,Romance,1900,35.88,39,1399.3200000000002,Healthy,Premium,126,Classic,8.096486486486487,Fiction,3,False,1
+461,Cloned cohesive attitude,Daniel Walsh,Science Fiction,1969,9.6,39,374.4,Healthy,Budget,57,Mid-Century,-17.376309523809525,Fiction,3,False,1
+462,Innovative 3rdgeneration database,Allison Contreras,Fantasy,1988,49.23,62,3052.2599999999998,Healthy,Premium,38,Mid-Century,23.248309859154926,Fiction,3,True,1
+463,Re-engineered disintermediate definition,Cheryl Anderson,Fantasy,1911,11.99,36,431.64,Healthy,Budget,115,Classic,-13.991690140845071,Fiction,3,False,1
+464,Function-based human-resource migration,Lauren Hall,Non-Fiction,1998,38.54,12,462.48,Low,Premium,28,Modern,9.772537313432835,Non-Fiction,3,False,1
+465,Organic attitude-oriented support,Kayla Clarke,Non-Fiction,1920,24.93,78,1944.54,Overstock,Mid,106,Classic,-3.8374626865671644,Non-Fiction,3,False,1
+466,Multi-channeled mission-critical initiative,Michelle Hanson,Fantasy,2015,37.17,93,3456.81,Overstock,Premium,11,Recent,11.18830985915493,Fiction,3,False,1
+467,Function-based dedicated frame,Larry Hunt,Romance,1979,13.82,96,1326.72,Overstock,Budget,47,Mid-Century,-13.963513513513515,Fiction,3,False,1
+468,Organized upward-trending parallelism,Nicole Davenport,Fantasy,1987,30.59,83,2538.97,Overstock,Mid,39,Mid-Century,4.608309859154929,Fiction,3,False,1
+469,Automated 5thgeneration customer loyalty,Kimberly Shannon,Fantasy,1967,23.25,92,2139.0,Overstock,Mid,59,Mid-Century,-2.731690140845071,Fiction,4,True,1
+470,Function-based mobile neural-net,Christopher Gomez,Fantasy,1915,27.67,40,1106.8000000000002,Healthy,Mid,111,Classic,1.6883098591549306,Fiction,3,False,1
+471,Cross-platform next generation website,Anna Roberts,Romance,1929,45.38,37,1679.0600000000002,Healthy,Premium,97,Classic,17.596486486486487,Fiction,4,False,1
+472,Stand-alone clear-thinking extranet,Craig Dominguez,Fiction,1942,28.09,9,252.81,Low,Mid,84,Classic,-0.29133333333333056,Fiction,3,False,1
+473,Fully-configurable mobile solution,Cathy Stone,Fantasy,1964,30.26,72,2178.7200000000003,Healthy,Mid,62,Mid-Century,4.2783098591549305,Fiction,3,False,1
+474,Grass-roots static hub,Ryan Mcintyre,Mystery,2010,46.84,98,4590.320000000001,Overstock,Premium,16,Modern,20.40481012658228,Fiction,3,False,1
+475,Stand-alone zero administration emulation,Michelle Lyons,Romance,1986,47.76,100,4776.0,Overstock,Premium,40,Mid-Century,19.976486486486483,Fiction,4,False,1
+476,Front-line next generation migration,Russell Sparks,Biography,1907,39.42,37,1458.54,Healthy,Premium,119,Classic,11.753076923076925,Non-Fiction,4,False,1
+477,Distributed cohesive approach,Chris Brown,Romance,2019,27.71,17,471.07,Healthy,Mid,7,Recent,-0.07351351351351454,Fiction,3,False,1
+478,Total logistical parallelism,Andrea Meyer,Science Fiction,1913,35.46,53,1879.38,Healthy,Premium,113,Classic,8.483690476190475,Fiction,3,False,1
+479,Balanced grid-enabled architecture,Christian Morales,Fiction,2009,38.27,60,2296.2000000000003,Healthy,Premium,17,Modern,9.888666666666673,Fiction,3,False,1
+480,Adaptive mobile toolset,Andrew James,Fiction,1940,38.15,75,2861.25,Healthy,Premium,86,Classic,9.768666666666668,Fiction,3,False,1
+481,Automated transitional hardware,Nicole Smith,Fiction,1980,10.55,77,812.35,Overstock,Budget,46,Mid-Century,-17.83133333333333,Fiction,3,False,1
+482,Pre-emptive transitional contingency,Joseph Holt,Science Fiction,1965,31.96,33,1054.68,Healthy,Mid,61,Mid-Century,4.983690476190475,Fiction,3,False,2
+483,Enterprise-wide analyzing alliance,Alicia Martin,Mystery,1931,14.03,46,645.38,Healthy,Budget,95,Classic,-12.405189873417724,Fiction,3,False,1
+484,User-centric discrete software,Emma Hudson,Non-Fiction,1991,37.51,37,1387.87,Healthy,Premium,35,Modern,8.742537313432834,Non-Fiction,3,False,1
+485,Decentralized content-based access,Nancy Taylor,Mystery,1900,23.16,57,1320.1200000000001,Healthy,Mid,126,Classic,-3.275189873417723,Fiction,3,False,1
+486,Monitored tangible extranet,Lisa Medina,Non-Fiction,2018,19.13,52,994.76,Healthy,Budget,8,Recent,-9.637462686567165,Non-Fiction,3,False,1
+487,Self-enabling actuating monitoring,Allison Salas,Mystery,1921,39.26,26,1020.76,Healthy,Premium,105,Classic,12.824810126582275,Fiction,3,False,1
+488,Optimized attitude-oriented synergy,Cory Ross,Non-Fiction,1985,49.15,64,3145.6,Healthy,Premium,41,Mid-Century,20.382537313432834,Non-Fiction,3,False,1
+489,Enhanced system-worthy middleware,Roger Austin,Science Fiction,1906,34.02,49,1666.9800000000002,Healthy,Mid,120,Classic,7.043690476190477,Fiction,3,False,1
+490,Progressive client-server infrastructure,Philip Thompson,Non-Fiction,2019,12.88,40,515.2,Healthy,Budget,7,Recent,-15.887462686567163,Non-Fiction,3,False,1
+491,Pre-emptive intangible adapter,Michael Hill,Fantasy,1910,14.87,2,29.74,Low,Budget,116,Classic,-11.111690140845072,Fiction,3,False,1
+492,Implemented next generation open architecture,Marcus Spencer,Science Fiction,1984,44.07,76,3349.32,Overstock,Premium,42,Mid-Century,17.093690476190474,Fiction,5,False,1
+493,User-centric bi-directional application,Anthony Poole,Science Fiction,1956,28.08,89,2499.12,Overstock,Mid,70,Mid-Century,1.1036904761904722,Fiction,3,False,1
+494,Triple-buffered dedicated strategy,Kimberly Smith MD,Romance,1901,6.66,59,392.94,Healthy,Budget,125,Classic,-21.123513513513515,Fiction,3,False,1
+495,Horizontal background throughput,Billy Lopez,Fiction,1987,20.31,43,873.3299999999999,Healthy,Budget,39,Mid-Century,-8.071333333333332,Fiction,3,False,1
+496,Decentralized radical forecast,James Adams,Science Fiction,1966,43.75,96,4200.0,Overstock,Premium,60,Mid-Century,16.773690476190474,Fiction,3,False,1
+497,Function-based local installation,Craig Thompson,Science Fiction,1919,24.1,33,795.3000000000001,Healthy,Mid,107,Classic,-2.8763095238095246,Fiction,3,False,1
+498,Secured 24/7 neural-net,Heather Marks,Non-Fiction,1975,10.88,22,239.36,Healthy,Budget,51,Mid-Century,-17.88746268656716,Non-Fiction,3,True,1
+499,Compatible transitional budgetary management,Isaac Nelson,Biography,1905,6.94,64,444.16,Healthy,Budget,121,Classic,-20.726923076923075,Non-Fiction,4,False,1
+500,Vision-oriented zero tolerance initiative,David Hatfield,Science Fiction,1921,15.94,64,1020.16,Healthy,Budget,105,Classic,-11.036309523809527,Fiction,4,False,1
